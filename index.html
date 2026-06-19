@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Management System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Student Management System</h1>
+
+    <section class="form-section">
+      <h2>Add Student</h2>
+      <form id="studentForm">
+        <div class="form-group">
+          <label for="name">Name</label>
+          <input type="text" id="name" placeholder="Enter student name" required>
+        </div>
+        <div class="form-group">
+          <label for="age">Age</label>
+          <input type="number" id="age" placeholder="Enter age" required min="1">
+        </div>
+        <div class="form-group">
+          <label for="grade">Grade</label>
+          <input type="text" id="grade" placeholder="Enter grade" required>
+        </div>
+        <button type="submit">Add Student</button>
+      </form>
+    </section>
+
+    <section class="search-section">
+      <h2>Search Students</h2>
+      <input type="text" id="searchInput" placeholder="Search by name...">
+    </section>
+
+    <section class="list-section">
+      <h2>Student List</h2>
+      <div id="loadingMessage" class="loading">Loading students...</div>
+      <div id="errorMessage" class="error"></div>
+      <div id="studentList"></div>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
